@@ -15,9 +15,9 @@ Está página exibe o conteúdo programático do curso de Versionamento e Arquiv
 6. Fluxo de Trabalho no Git
 
 7. Arquivos de Marcação
-  * Arquivos XML
-  * JSON
-  * YAML
+   * Arquivos XML
+   * JSON
+   * YAML
 
 
 
