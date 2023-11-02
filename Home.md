@@ -1,5 +1,7 @@
 # Versionamento e Arquivos de Marcação:
 
+![branches e versionamento](https://i.stack.imgur.com/RSAAo.png)
+
 Está página exibe o conteúdo programático do curso de Versionamento e Arquivos de Marcação.
 
 1. Introdução e Versionamento
