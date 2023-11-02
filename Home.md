@@ -26,7 +26,7 @@ Está página exibe o conteúdo programático do curso de Versionamento e Arquiv
 ## Apresentação:
 ![Gif do mascote do GitHub](https://media.tenor.com/A15H8E1VUh8AAAAC/github-cat.gif)
 
-Gostaria de saber mais sobre GitHub? Então acesse: [Sobre GitHub na Wikipedia](https://en.wikipedia.org/wiki/GitHub)
+💡 Gostaria de saber mais sobre GitHub? Então acesse: [GitHub](https://en.wikipedia.org/wiki/GitHub)
 
 
 
