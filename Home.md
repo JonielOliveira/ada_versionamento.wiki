@@ -24,7 +24,9 @@ Está página exibe o conteúdo programático do curso de Versionamento e Arquiv
    * YAML
 
 ## Apresentação:
-![Gif do mascote do GitHub](https://media.tenor.com/A15H8E1VUh8AAAAC/github-cat.gif) 
+![Gif do mascote do GitHub](https://media.tenor.com/A15H8E1VUh8AAAAC/github-cat.gif)
+
+Gostaria de saber mais sobre GitHub? Então acesse: [Sobre GitHub na Wikipedia](https://en.wikipedia.org/wiki/GitHub)
 
 
 
