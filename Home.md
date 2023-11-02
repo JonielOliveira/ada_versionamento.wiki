@@ -4,6 +4,8 @@
 
 Está página exibe o conteúdo programático do curso de Versionamento e Arquivos de Marcação.
 
+## Ementa do curso:
+
 1. Introdução e Versionamento
 
 2. Introdução ao Git
