@@ -23,6 +23,8 @@ Está página exibe o conteúdo programático do curso de Versionamento e Arquiv
    * JSON
    * YAML
 
+## Apresentação:
+![Gif do mascote do GitHub](https://media.tenor.com/A15H8E1VUh8AAAAC/github-cat.gif) 
 
 
 
